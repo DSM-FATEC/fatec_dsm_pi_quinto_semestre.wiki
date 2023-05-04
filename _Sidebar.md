@@ -16,6 +16,8 @@
 
 [Endpoints](Endpoints)
 
+[Mensageria](Mensageria)
+
 [Banco de Dados](Banco_de_Dados)
 
 [Metodologia Scrum](Scrum)
