@@ -12,12 +12,6 @@
 
 [Requisitos Funcionais](Requisitos_Funcionais)
 
-> [Endpoints](Endpoints)
-
-> [Mensageria](Mensageria)
-
-> [IOT](IOT)
-
 [Requisitos de Interface](Requisitos_de_Interface)
 
 [Banco de Dados](Banco_de_Dados)
