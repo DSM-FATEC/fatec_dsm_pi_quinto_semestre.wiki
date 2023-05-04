@@ -9,4 +9,4 @@ Em nossa estrutura possuímos a API com seus endpoints, uma mensageria e os arte
 
 > [Mensageria](Mensageria)
 
-> [IOT](IOT)
+> [IoT](IoT)
