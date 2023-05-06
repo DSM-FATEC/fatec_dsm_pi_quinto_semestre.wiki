@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/logo%20pi%20pq.png" width="30%">
+  <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/logo%20pi%20pq.png" width="20%">
 </p>
+
 
 Welcome to the fatec_dsm_pi_quinto_semestre wiki!
