@@ -1,12 +1,12 @@
 # Escopo
 
-- Realização do cadastro de artefatos;
+- Realização do cadastro, edição e deleção de artefatos;
 
-- Edição de artefatos;
+- Conexão entre artefatos e mobile;
 
-- Deletar artefatos;
+- Disparo de eventos ocorridos em artefatos;
 
-- Disponibilização de visualização do histórico de conexão à artefatos.
+- Listagem do histórico de conexão à artefatos e seus eventos.
 
 
 
