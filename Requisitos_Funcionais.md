@@ -4,8 +4,185 @@ Os requisitos funcionais ditam como os componentes (API, Artefato e Mobile) se c
 
 ## Casos de uso
 
+# EXEMPLO
 <p align="center">
 <img src="https://github.com/gustapinto/fatec_dsm_pi_quarto_semestre/blob/main/api/docs/diagramas/Casos%20de%20uso.jpg">
+</p>
+
+<p align="center">
+<
+
+## Comunicação em artefatos
+
+```mermaid
+flowchart LR
+    art1(Artefato Produtor 1)
+    art2(Artefato Produtor 2)
+    art3(Artefato Produtor 3)
+    app1(Aplicativo 1)
+    app2(Aplicativo 2)
+    app3(Aplicativo 3)
+    msg(Mensageria)
+    api(API)
+    bd[(Banco de dados)]
+
+    art1 --> msg
+    art2 --> msg
+    art3 --> msg
+
+    msg --> api <--> bd
+
+    api <== websocket ==> app1
+    api <== websocket ==> app2
+    api <== websocket ==> app3
+```
+
+## Comunicação em beacons
+
+```mermaid
+flowchart LR
+    b1(Beacon 1)
+    b2(Beacon 2)
+    b3(Beacon 3)
+    app1(Aplicativo 1)
+    app2(Aplicativo 2)
+    app3(Aplicativo 3)
+    api(API)
+    bd[(Banco de dados)]
+
+    app1 <--> api
+    app2 <--> api
+    app3 <--> api
+    api <--> bd
+
+    b1 -..-> app1
+    b2 -..-> app2
+    b3 -..-> app3
+```
+
+### Descoberta de artefatos pelo aplicativo
+
+```mermaid
+sequenceDiagram
+    autonumber
+
+    actor Usuario
+    participant Aplicativo
+    participant API
+    participant Banco de dados
+
+    Usuario->>Aplicativo: Abre aplicativo
+
+    activate Usuario
+    activate Aplicativo
+
+    loop 5 Segundos
+        Aplicativo-->Aplicativo: Busca por um novo artefato
+
+        alt Novo Artefato encontrado
+            Aplicativo-->Aplicativo: Obtém id do Artefato
+            Aplicativo->>API: Obtém dados do Artefato pelo id
+
+            activate API
+
+            API->>Banco de dados: Busca dados do Artefato e seu último evento
+
+            activate Banco de dados
+
+            Banco de dados-->>API: Dados do Artefato e seu último evento
+
+            deactivate Banco de dados
+
+            alt Dados encontrados
+                alt Artefato está ativo
+                    API-->>Aplicativo: [200] Dados do Artefato e seu último evento
+                else Artefato não está ativo
+                    API-->>Aplicativo: [204] Objeto vazio
+                end
+            else Dados não encontrados
+                API-->>Aplicativo:[204] Objeto vazio
+            end
+
+            deactivate API
+
+            Aplicativo--)Usuario: Emite notificação sobre o Artefato
+
+            alt Artefato é um produtor e último evento não é nulo
+                Aplicativo--)Usuario: Emite notificação sobre o último evento do Artefato
+            else Artefato não é produtor mas possui comportamento
+                Aplicativo--)Usuario: Emite notificação sobre o comportamento do Artefato
+            end
+        else Artefato não encontrado
+            Aplicativo-->Aplicativo: Continua
+        end
+
+    end
+
+
+    deactivate Usuario
+    deactivate Aplicativo
+```
+
+### Envio de eventos pelos artefatos produtores
+
+```mermaid
+sequenceDiagram
+    autonumber
+
+    participant Artefato
+    participant Mensageria
+    participant API
+    participant Banco de dados
+    participant Aplicativo
+    actor Usuario
+
+
+    activate Artefato
+
+    Artefato-)Mensageria: Envia mensagem com evento
+
+    deactivate Artefato
+    activate Mensageria
+
+    Mensageria->>API: Consome evento
+
+    deactivate Mensageria
+    activate API
+
+    API-->API: Obém evento da mensagem
+
+    API->>Banco de dados: Salva evento no banco de dados
+
+    activate Banco de dados
+
+    Banco de dados-->>API: Evento com relacionamentos
+
+    deactivate Banco de dados
+
+    alt Artefato está ativo
+        API-)Aplicativo: [Websocket] Envia evento
+
+        activate Aplicativo
+
+        Aplicativo--)Usuario: Emite notificação sobre o evento
+
+        activate Usuario
+        deactivate Usuario
+        deactivate Aplicativo
+    end
+
+    API --> API: Marca mensagem como lida
+
+    deactivate API
+```
+</p>
+
+
+## Comunicação entre serviços
+
+# EXEMPLO
+<p align="center">
+<img src="https://github.com/gustapinto/fatec_dsm_pi_quarto_semestre/blob/main/api/docs/diagramas/infraestrutura_do_ambiente_de_produ%C3%A7%C3%A3o.png" width="65%">
 </p>
 
 
