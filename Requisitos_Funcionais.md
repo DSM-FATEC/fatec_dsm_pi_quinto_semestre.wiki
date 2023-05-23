@@ -3,7 +3,6 @@
 Os requisitos funcionais ditam como os componentes (API, Artefato e Mobile) se comportam em conjunto e se comunicam, sendo esses processos definidos pelos seguintes diagramas:
 
 <p align="center">
-<
 
 ## Casos de uso do aplicativo
 
@@ -53,11 +52,6 @@ flowchart LR
     a --> j([Receber eventos pela mensageria])
     a --> k([Replicar eventos para o websocket])
 ```
->
-</p>
-
-<p align="center">
-<
 
 ## Comunicação em artefatos
 
@@ -222,8 +216,6 @@ sequenceDiagram
 
     deactivate API
 ```
-</p>
-
 
 ## Comunicação entre serviços
 
