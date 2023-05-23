@@ -2,11 +2,58 @@
 
 Os requisitos funcionais ditam como os componentes (API, Artefato e Mobile) se comportam em conjunto e se comunicam, sendo esses processos definidos pelos seguintes diagramas:
 
-## Casos de uso
-
-# EXEMPLO
 <p align="center">
-<img src="https://github.com/gustapinto/fatec_dsm_pi_quarto_semestre/blob/main/api/docs/diagramas/Casos%20de%20uso.jpg">
+<
+
+## Casos de uso do aplicativo
+
+```mermaid
+flowchart LR
+    u[Aplicativo]
+
+    u --> a([Notificar sobre eventos em tempo real])
+    u --> b([Notificar sobre novos artefatos no raio do wi-fi])
+    u --> c([Detectar novos artefatos])
+    u --> d([Obter dados detalhados sobre os artefatos encontrados])
+    u --> e([Exibir informações detalhadas sobre um evento])
+    u --> f([Exibir histórico de eventos detectados pelo aparelho])
+    u --> g([Cadastrar novo usuário])
+    u --> h([Fazer login do usuário])
+```
+
+## Casos de uso em artefatos
+
+```mermaid
+flowchart LR
+    a[Artefato]
+
+    a --> c([Obter comportamentos])
+    a --> d([Executar comportamentos])
+    a --> e([Se conectar a uma rede wi-fi])
+    a --> f([Expor um access point com o seu id])
+    a --> g([Se conectar a um tópico MQTT])
+    a --> b([Disparar eventos para o tópico MQTT])
+```
+
+## Casos de uso da api
+
+```mermaid
+flowchart LR
+    a[API]
+    crud([CRUD])
+
+    a --> c([Eventos]) -. "extends" .-> crud
+    a --> d([Artefatos]) -. "extends" .-> crud
+    a --> e([Tipos de artefato]) -. "extends" .-> crud
+    a --> f([Entidades]) -. "extends" .-> crud
+    a --> g([Tipos de entidade]) -. "extends" .-> crud
+    a --> l([Usuarios]) -. "extends" .-> crud
+    a --> m([Se conectar a um banco de dados])
+    a --> h([Se conectar a mensageria])
+    a --> j([Receber eventos pela mensageria])
+    a --> k([Replicar eventos para o websocket])
+```
+>
 </p>
 
 <p align="center">
@@ -60,7 +107,7 @@ flowchart LR
     b3 -..-> app3
 ```
 
-### Descoberta de artefatos pelo aplicativo
+## Descoberta de artefatos pelo aplicativo
 
 ```mermaid
 sequenceDiagram
@@ -123,7 +170,7 @@ sequenceDiagram
     deactivate Aplicativo
 ```
 
-### Envio de eventos pelos artefatos produtores
+## Envio de eventos pelos artefatos produtores
 
 ```mermaid
 sequenceDiagram
@@ -182,7 +229,7 @@ sequenceDiagram
 
 # EXEMPLO
 <p align="center">
-<img src="https://github.com/gustapinto/fatec_dsm_pi_quarto_semestre/blob/main/api/docs/diagramas/infraestrutura_do_ambiente_de_produ%C3%A7%C3%A3o.png" width="65%">
+<img src="link" width="65%">
 </p>
 
 
