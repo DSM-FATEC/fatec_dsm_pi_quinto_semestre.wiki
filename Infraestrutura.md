@@ -1,6 +1,6 @@
 # Infraestrutura
 
-Os serviços de backend que compõe o Guia-me são hospedados primariamente em serviços de cloud do tipo SaaS (Software as a Service) e PaaS (Platform as a Service), objetivando simplificar o processo de deploy e manutenção dos mesmos, tendo a infraestrutura definida pelos seguintes diagramas:
+Os serviços de backend que compõe o Guia-me são hospedados primariamente em provedores cloud do tipo SaaS (Software as a Service) e PaaS (Platform as a Service), simplificando o processo de deploy e manutenção desses serviços, [Lightsail](https://aws.amazon.com/pt/lightsail/) e [CloudAMQP](https://www.cloudamqp.com/), tendo sua infraestrutura definida pelos seguintes diagramas:
 
 ## Comunicação entre serviços
 
