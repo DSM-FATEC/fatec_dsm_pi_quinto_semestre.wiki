@@ -5,7 +5,7 @@ Os serviços de backend que compõe o Guia-me são hospedados primariamente em s
 ## Comunicação entre serviços
 
 <p align="center">
-<img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/diagramas/comunica%C3%A7%C3%A3o_entre_servi%C3%A7os.png" width="45%">
+<img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/diagramas/comunica%C3%A7%C3%A3o_entre_servi%C3%A7os.png" width="50%">
 </p>
 
 ## Infraestrutura
