@@ -3,7 +3,7 @@
 - Utilização intuitiva;
 - Manuseio facilitado dos artefatos;
 - Serviços desenvolvidos em linguagens e plataformas modernas;
-- O aplicativo é multiplataforma.
+- Aplicativo multiplataforma.
 
 
 # Restrições
