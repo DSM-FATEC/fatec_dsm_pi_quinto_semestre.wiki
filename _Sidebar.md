@@ -14,6 +14,8 @@
 
 [Requisitos de Interface](Requisitos_de_Interface)
 
+[Infraestrutura](Infraestrutura)
+
 [Banco de Dados](Banco_de_Dados)
 
 [Glossário e Bibliografia](Glossário_e_Bibliografia)  
