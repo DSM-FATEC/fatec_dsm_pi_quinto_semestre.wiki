@@ -1,13 +1,13 @@
 # Atributos de Qualidade
 
 - Utilização intuitiva;
+- Aplicativo multiplataforma;
 - Manuseio facilitado dos artefatos;
-- Serviços desenvolvidos em linguagens e plataformas modernas;
-- Aplicativo multiplataforma.
+- Serviços desenvolvidos em linguagens e plataformas modernas.
 
 
 # Restrições
 
 - Base de código fragmentada;
-- O aplicativo funciona apenas se o usuário possuir acesso à internet;
+- Aplicativo dependente de acesso à internet;
 - Implementação complexa, a qual se faz dependente do tipo de artefato.
