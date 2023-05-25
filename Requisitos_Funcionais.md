@@ -217,14 +217,6 @@ sequenceDiagram
     deactivate API
 ```
 
-## Comunicação entre serviços
-
-# EXEMPLO
-<p align="center">
-<img src="link" width="65%">
-</p>
-
-
 Em nossa estrutura possuímos a API com seus endpoints, uma mensageria e os artefatos de IoT, cujas documentações específicas podem ser encontradas em:
 
 > [Endpoints](Endpoints)
