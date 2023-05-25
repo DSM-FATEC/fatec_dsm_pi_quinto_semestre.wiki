@@ -2,7 +2,7 @@
 
 - Utilização intuitiva;
 - Manuseio facilitado dos artefatos;
-- Os componentes são desenvolvidos em linguagens e plataformas modernas;
+- Serviços desenvolvidos em linguagens e plataformas modernas;
 - O aplicativo é multiplataforma.
 
 
