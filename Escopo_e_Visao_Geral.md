@@ -1,12 +1,12 @@
 # Escopo
 
-- Realização do cadastro, edição e deleção de artefatos;
+- Realização do cadastro, edição e deleção de [artefatos](Glossário_e_Bibliografia);
 
-- Conexão entre artefatos e mobile;
+- Conexão entre [artefatos](Glossário_e_Bibliografia) e mobile;
 
-- Disparo de eventos ocorridos em artefatos;
+- Disparo de eventos ocorridos em [artefatos](Glossário_e_Bibliografia);
 
-- Listagem do histórico de conexão à artefatos e seus eventos.
+- Listagem do histórico de conexão à [artefatos](Glossário_e_Bibliografia) e seus eventos.
 
 
 
