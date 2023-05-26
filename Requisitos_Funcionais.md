@@ -1,6 +1,6 @@
 # Requisitos Funcionais
 
-Os requisitos funcionais ditam como os componentes (API, Artefato e Mobile) se comportam em conjunto e se comunicam, sendo esses processos definidos pelos seguintes diagramas:
+Os requisitos funcionais ditam como os componentes (API, [artefato](Glossário_e_Bibliografia) e Mobile) se comportam em conjunto e se comunicam, sendo esses processos definidos pelos seguintes diagramas:
 
 <p align="center">
 
@@ -53,7 +53,7 @@ flowchart LR
     a --> k([Replicar eventos para o websocket])
 ```
 
-## Comunicação em artefatos
+## Comunicação em [artefatos](Glossário_e_Bibliografia)
 
 ```mermaid
 flowchart LR
@@ -164,7 +164,7 @@ sequenceDiagram
     deactivate Aplicativo
 ```
 
-## Envio de eventos pelos artefatos produtores
+## Envio de eventos pelos [artefatos](Glossário_e_Bibliografia) produtores
 
 ```mermaid
 sequenceDiagram
@@ -217,7 +217,7 @@ sequenceDiagram
     deactivate API
 ```
 
-Em nossa estrutura possuímos a API com seus endpoints, uma mensageria e os artefatos de IoT, cujas documentações específicas podem ser encontradas em:
+Em nossa estrutura possuímos a API com seus endpoints, uma mensageria e os [artefatos](Glossário_e_Bibliografia) de IoT, cujas documentações específicas podem ser encontradas em:
 
 > [Endpoints](Endpoints)
 
