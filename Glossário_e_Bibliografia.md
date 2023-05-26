@@ -6,7 +6,7 @@
 
   - Envie eventos para a mensageria sempre que seu estado mudar.
 
-**Evento**: toda e qualquer mudança de estado que seja disparada pelos artefatos. Ex: “O semáforo Nº2 mudou para verde” ou “A loja O Boticário acabou de abrir”.
+**Evento ou Estado**: toda e qualquer mudança de estado que seja disparada pelos artefatos. Ex: “O semáforo Nº2 mudou para verde” ou “A loja O Boticário acabou de abrir”.
 
 **Estado inicial**: listagem do último evento de cada artefato (1 evento para 1 artefato), utilizado na tela inicial do aplicativo assim que o usuário o inicia, já que quando é aberto, o aplicativo ainda não está recebendo novos eventos dos artefatos.
 
