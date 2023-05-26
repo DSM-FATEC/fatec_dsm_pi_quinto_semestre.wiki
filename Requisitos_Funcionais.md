@@ -20,7 +20,7 @@ flowchart LR
     u --> h([Fazer login do usuário])
 ```
 
-## Casos de uso em artefatos
+## Casos de uso em [artefatos](Glossário_e_Bibliografia)
 
 ```mermaid
 flowchart LR
@@ -101,7 +101,7 @@ flowchart LR
     b3 -..-> app3
 ```
 
-## Descoberta de artefatos pelo aplicativo
+## Descoberta de [artefatos](Glossário_e_Bibliografia) pelo aplicativo
 
 ```mermaid
 sequenceDiagram
