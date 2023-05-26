@@ -4,9 +4,9 @@
 
 - Conexão entre [artefatos](Glossário_e_Bibliografia) e mobile;
 
-- Disparo de eventos ocorridos em [artefatos](Glossário_e_Bibliografia);
+- Disparo de [eventos](Glossário_e_Bibliografia) ocorridos em [artefatos](Glossário_e_Bibliografia);
 
-- Listagem do histórico de conexão à [artefatos](Glossário_e_Bibliografia) e seus eventos.
+- Listagem do histórico de conexão à [artefatos](Glossário_e_Bibliografia) e seus [eventos](Glossário_e_Bibliografia).
 
 
 
