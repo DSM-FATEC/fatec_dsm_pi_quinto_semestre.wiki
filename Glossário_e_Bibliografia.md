@@ -86,3 +86,7 @@ LEI BRASILEIRA DE INCLUSÃO DA PESSOA COM DEFICIÊNCIA (Lei nº 13.146/2015). Di
 FERNANDES, Simone. Acessibilidade e design universal: conceitos, desafios e perspectivas. São Paulo: SENAC, 2016.
 
 FLUTTER. Disponível em:[Flutter - Build apps for any screen](https://flutter.dev/) . Acesso em: 21 maio 2023.
+
+[Gerenciamento de Projetos, PMI-PMO-PMP-Canvas | Robson Camargo](https://robsoncamargo.com.br/blog/modelo-de-canvas-para-o-gerenciamento-de-projetos)  acesso em 30/05/2023
+
+[Introdução ao PM Canvas  Uma Nova Forma de Gerenciar](https://www.devmedia.com.br/introducao-ao-pm-canvas-uma-nova-forma-de-gerenciar/33333)  acesso em 30/05/2023
