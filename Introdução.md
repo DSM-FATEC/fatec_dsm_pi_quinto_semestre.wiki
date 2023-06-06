@@ -1,18 +1,5 @@
-Introdução
+A acessibilidade para pessoas com deficiência visual no trânsito é um tema de grande relevância que necessita de maior atenção na busca por cidades inteligentes e inclusivas, sendo necessária a criação de inovações que desempenhem um papel fundamental no fornecimento de recursos e informações acessíveis para pessoas com deficiência visual durante sua locomoção nas vias urbanas, através de um design intuitivo e de recursos de áudio, eles fornecem orientações sobre os eventos urbanos e para a percepção dos arredores.
 
-[O que é acessibilidade](https://gustapinto.atlassian.net/jira/software/projects/PI5S/boards/1/roadmap?selectedIssue=PI5S-26)
+Através dessas tecnologias, os usuários com deficiência visual podem acessar informações importantes e garantir a autonomia e segurança durante suas jornadas diárias. o Guia-me utiliza a conectividade com dispositivos inteligentes presentes nas cidades, como semáforos inteligentes, para fornecer informações sobre a mudança de sinalização e orientar os usuários na travessia de ruas e cruzamentos.
 
-[O que são cidades inteligentes](https://gustapinto.atlassian.net/jira/software/projects/PI5S/boards/1/roadmap?selectedIssue=PI5S-20)
-
-[O que faz uma cidade inteligente ser eficaz](https://gustapinto.atlassian.net/jira/software/projects/PI5S/boards/1/roadmap?selectedIssue=PI5S-21)
-
-[O que são os semáforos inteligentes](https://gustapinto.atlassian.net/jira/software/projects/PI5S/boards/1/roadmap?selectedIssue=PI5S-17)
-
-[Semáforos inteligentes possuem interfaces seriais e como eles controlam o tempo](https://gustapinto.atlassian.net/jira/software/projects/PI5S/boards/1/roadmap?selectedIssue=PI5S-19)
-
-[Pesquisa com membros do público alvo sobre as suas dificuldades cotidianas](https://gustapinto.atlassian.net/jira/software/projects/PI5S/boards/1/roadmap?selectedIssue=PI5S-28)
-
-
-A acessibilidade é um tema de extrema importância, pois promove a inserção de todos os indivíduos na sociedade com acessos igualitários e sem distinção. Diante da era atual, a da tecnologia, é de suma importância a propagação dessa causa para a elevação do bem-estar social. Atualmente já estão sendo desenvolvidos projetos de inclusão urbana com a introdução da tecnologia na cidade, tornando-as inteligentes e possuidoras de produtos como semáforos inteligentes que se ajustam de acordo com o trânsito. Tendo em vista essa evolução, é necessário torná-las universais.
-
-Baseando-se na falta de acessibilidade em vias públicas, que dificulta a locomoção e acesso à locais essenciais para pessoas com diferentes deficiências e na estruturação de cidades e comunidades sustentáveis, foi desenvolvido um artefato de IoT (Internet of Things) para o envio de eventos a um aplicativo, onde serão lidos pelo smartphone e notificados de uma forma inteligível ao usuário com dificuldade visual, proporcionando a autonomia para andar e perceber o mundo ao seu redor na palma de sua mão.
+Essa integração entre a acessibilidade no trânsito e o conceito de cidades inteligentes é uma combinação que torna os ambientes urbanos inclusivos e adaptados às necessidades de todos os cidadãos. Ao promover a acessibilidade no trânsito e a utilização de tecnologias inovadoras, da-se um passo importante em direção a uma sociedade igualitária.
