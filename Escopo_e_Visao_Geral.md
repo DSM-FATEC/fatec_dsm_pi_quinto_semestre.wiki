@@ -11,3 +11,7 @@
 
 
 # Visão Geral
+
+A acessibilidade é um tema de extrema importância, pois promove a inserção de todos os indivíduos na sociedade com acessos igualitários e sem distinção. Diante da era atual, a da tecnologia, é de suma importância a propagação dessa causa para a elevação do bem-estar social. Atualmente já estão sendo desenvolvidos projetos de inclusão urbana com a introdução da tecnologia na cidade, tornando-as inteligentes e possuidoras de produtos como semáforos inteligentes que se ajustam de acordo com o trânsito. Tendo em vista essa evolução, é necessário torná-las universais.
+
+Baseando-se na falta de acessibilidade em vias públicas, que dificulta a locomoção e acesso à locais essenciais para pessoas com diferentes deficiências e na estruturação de cidades e comunidades sustentáveis, foi desenvolvido um aparelho em IOT para o envio de eventos ao mobile, onde serão lidos pelo aparelho e transmitidos de uma forma inteligível ao usuário com dificuldade visual, proporcionando a autonomia para andar e perceber o mundo ao seu redor na palma de sua mão.
