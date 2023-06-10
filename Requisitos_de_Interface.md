@@ -50,5 +50,5 @@ Essa é a tela onde foi criado o login, sendo necessário para o procedimento a 
 <p align="center">
   <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/telas-frontend/Sign%20Up.png" width="30%">
   <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/telas-frontend/Add%20User.png" width="30%">
-  <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/telas-frontend/Sign%20Up-Error.png" width="30.5%">
+  <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/telas-frontend/Sign%20Up-Error.png" width="30%">
 </p>
