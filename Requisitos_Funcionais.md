@@ -219,8 +219,6 @@ sequenceDiagram
 
 Em nossa estrutura possuímos a API com seus endpoints, uma mensageria e os [artefatos](Glossário_e_Bibliografia) de IoT, cujas documentações específicas podem ser encontradas em:
 
-> [Endpoints](Endpoints)
-
-> [Mensageria](Mensageria)
-
-> [IoT](IoT)
+- [Endpoints](Endpoints)
+- [Mensageria](Mensageria)
+- [IoT](IoT)
