@@ -120,47 +120,39 @@ sequenceDiagram
     loop 5 Segundos
         Aplicativo-->Aplicativo: Busca por um novo artefato
 
-        alt Novo Artefato encontrado
-            Aplicativo-->Aplicativo: Obtém id do Artefato
-            Aplicativo->>API: Obtém dados do Artefato pelo id
+        alt Novo wi-fi de artefato encontrado
+            Aplicativo-->Aplicativo: Obtém id do artefato
+            Aplicativo->>API: Obtém dados do artefato pelo id
 
             activate API
 
-            API->>Banco de dados: Busca dados do Artefato e seu último evento
+            API->>Banco de dados: Busca artefato pelo id
 
             activate Banco de dados
 
-            Banco de dados-->>API: Dados do Artefato e seu último evento
+            alt artefato encontrado
+                Banco de dados-->>API: Dados do artefato
+                API-->>Aplicativo: Dados do artefato
 
-            deactivate Banco de dados
+                Aplicativo-->Aplicativo: Valida se o artefato está ativo
 
-            alt Dados encontrados
-                alt Artefato está ativo
-                    API-->>Aplicativo: [200] Dados do Artefato e seu último evento
-                else Artefato não está ativo
-                    API-->>Aplicativo: [204] Objeto vazio
+                alt artefato ativo
+                    Aplicativo-->Aplicativo: Adiciona id do artefato na lista de conectados
+                    Aplicativo--)Usuario: Emite notificação sobre o artefato
+                    deactivate Usuario
                 end
-            else Dados não encontrados
-                API-->>Aplicativo:[204] Objeto vazio
+            else artefato não encontrado
+                Banco de dados-->>API: Objeto vazio
+                deactivate Banco de dados
+
+                API-->>Aplicativo: Objeto vazio
+                deactivate API
+
+                Aplicativo-->Aplicativo: Ignora artefato não encontrado
             end
-
-            deactivate API
-
-            Aplicativo--)Usuario: Emite notificação sobre o Artefato
-
-            alt Artefato é um produtor e último evento não é nulo
-                Aplicativo--)Usuario: Emite notificação sobre o último evento do Artefato
-            else Artefato não é produtor mas possui comportamento
-                Aplicativo--)Usuario: Emite notificação sobre o comportamento do Artefato
-            end
-        else Artefato não encontrado
-            Aplicativo-->Aplicativo: Continua
         end
-
     end
 
-
-    deactivate Usuario
     deactivate Aplicativo
 ```
 
@@ -177,7 +169,6 @@ sequenceDiagram
     participant Aplicativo
     actor Usuario
 
-
     activate Artefato
 
     Artefato-)Mensageria: Envia mensagem com evento
@@ -185,13 +176,12 @@ sequenceDiagram
     deactivate Artefato
     activate Mensageria
 
-    Mensageria->>API: Consome evento
+    API-)Mensageria: Consome evento
 
     deactivate Mensageria
     activate API
 
     API-->API: Obém evento da mensagem
-
     API->>Banco de dados: Salva evento no banco de dados
 
     activate Banco de dados
@@ -201,15 +191,22 @@ sequenceDiagram
     deactivate Banco de dados
 
     alt Artefato está ativo
-        API-)Aplicativo: [Websocket] Envia evento
+        API-)Aplicativo: [Websocket] Dados do evento com relacionamentos
 
         activate Aplicativo
 
-        Aplicativo--)Usuario: Emite notificação sobre o evento
+        Aplicativo-->Aplicativo: Valida se artefato do evento está na lista de conectados
 
-        activate Usuario
-        deactivate Usuario
-        deactivate Aplicativo
+        alt Artefato está na lista de conectados
+            Aplicativo-->Aplicativo: Renderiza card do evento
+
+            activate Usuario
+
+            Aplicativo--)Usuario: Emite notificação sobre o evento
+            
+            deactivate Usuario
+            deactivate Aplicativo
+        end
     end
 
     API --> API: Marca mensagem como lida
