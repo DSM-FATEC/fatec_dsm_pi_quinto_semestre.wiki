@@ -1,5 +1,3 @@
-# Segurança
-
 Para garantir a integridade dos serviços que compõem o backend do projeto foram implementadas técnicas que visam reforçar a segurança dos mesmos contra eventuais ataques cibernéticos, tais técnicas podem ser classificadas em dois tipos, a segurança de aplicação e a segurança de infraestrutura.
 
 ## Segurança de aplicação
