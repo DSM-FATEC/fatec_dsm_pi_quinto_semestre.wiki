@@ -1,5 +1,3 @@
-# Objetivos
-
 * Facilitar a percepção dos arredores para pessoas com deficiências visuais;
 
 * Emitir alertas de conexão com [artefatos](Glossário_e_Bibliografia);
