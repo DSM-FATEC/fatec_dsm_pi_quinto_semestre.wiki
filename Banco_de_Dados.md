@@ -1,5 +1,3 @@
-# Banco de Dados
-
 No guia-me utilizamos uma base de dados relacional [PostgreSQL](https://www.postgresql.org/), modelada a partir do seguinte diagrama:
 
 ```mermaid
