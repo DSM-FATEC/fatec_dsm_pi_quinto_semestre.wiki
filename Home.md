@@ -3,4 +3,4 @@
 </p>
 
 
-Este projeto constitui-se na criação de um aplicativo mobile que emite notificações referentes a mudanças de [estado](Glossário_e_Bibliografia) ou [evento](Glossário_e_Bibliografia) de um [artefato](Glossário_e_Bibliografia) quando se conectar à ele. Para isso será utilizado a placa NodeMCU com uma integração de uma API própria que utilizará a linguagem Python para a criação desses [artefatos](Glossário_e_Bibliografia), além de Dart e Flutter para a exibição de notificações no mobile.
+Este projeto constitui-se na criação de um aplicativo mobile que emite notificações referentes a mudanças de [estado](Glossário_e_Bibliografia) ou [evento](Glossário_e_Bibliografia) de um [artefato](Glossário_e_Bibliografia) quando se conectar a ele. Para isso será utilizado o microcontrolador [NodeMCU](https://www.nodemcu.com/index_en.html) com uma integração de uma API própria, desenvolvida utilizando [FastAPI](https://fastapi.tiangolo.com/) e [Python](https://www.python.org/) para a criação desses [artefatos](Glossário_e_Bibliografia), além de [Dart](https://dart.dev/) e [Flutter](https://flutter.dev/) para a exibição de notificações no mobile.
