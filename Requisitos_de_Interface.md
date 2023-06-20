@@ -23,15 +23,15 @@ Essa é a tela onde será realizado o acesso ao aplicativo, sendo necessário um
 
 ### Interativa
 
-Nessa tela é onde são apresentadas as notificações que posteriormente serão lidas ao usuário sobre os eventos presentes nos artefatos e suas mudanças.
+Nessa tela é onde são apresentadas as notificações que posteriormente serão lidas ao usuário sobre os [eventos](Glossário_e_Bibliografia) presentes nos [artefatos](Glossário_e_Bibliografia) e suas mudanças.
 
-Inicialmente não haverá noficações:
+Inicialmente não haverá notificações:
 
 <p align="center">
   <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/telas-frontend/Display%20Screen%20no%20Notify.png" width="30%">
 </p>
 
-Conforme houver a conexão com os artefatos, passará a apresentar brevemente as notficações pertencentes ao estado de conexão:
+Conforme houver a conexão com os [artefatos](Glossário_e_Bibliografia), passará a apresentar brevemente as notificações pertencentes ao [estado](Glossário_e_Bibliografia) de conexão:
 
 <p align="center">
   <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/telas-frontend/Display%20Screen%20op.%202.png" width="30%">
@@ -45,7 +45,7 @@ Onde essas notificações poderão ser selecionadas e então ser exposta uma bre
 
 ### Cadastro 
 
-Essa é a tela onde foi criado o login, sendo necessário para o procedimento a incersão de nome, email e a criação de uma senha, onde após a validação é apresentado o status da criação como "Sucesso" ou "Falha".
+Essa é a tela onde foi criado o login, sendo necessário para o procedimento a inserção de nome, email e a criação de uma senha, onde após a validação é apresentado o status da criação como "Sucesso" ou "Falha".
 
 <p align="center">
   <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/blob/main/docs/telas-frontend/Sign%20Up.png" width="30%">
