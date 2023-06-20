@@ -6,7 +6,7 @@ A [API](Glossário_e_Bibliografia) desenvolvida possui dois tipos de [endpoints]
 
 ## [Endpoints](Glossário_e_Bibliografia) REST
 
-Os [endpoints](Glossário_e_Bibliografia) da [API](Glossário_e_Bibliografia) são documentados através de uma interface [Swagger](https://swagger.io/) gerada automaticamente pelo [Fast API](https://fastapi.tiangolo.com/), framework utilizado para a construção do backend, a qual pode ser encontrada em [Swagger da aplicação](https://guiame-api.3far1ivu8btka.us-east-1.cs.amazonlightsail.com/docs#/Eventos/obtem_evento_evento__id__get)
+Os [endpoints](Glossário_e_Bibliografia) da [API](Glossário_e_Bibliografia) são documentados através de uma interface [Swagger](https://swagger.io/) gerada automaticamente pelo [Fast API](https://fastapi.tiangolo.com/), framework utilizado para a construção do backend, a qual pode ser encontrada em [Swagger](https://guiame-api.3far1ivu8btka.us-east-1.cs.amazonlightsail.com/docs#/Eventos/obtem_evento_evento__id__get) da aplicação.
 
 
 ## [Websocket](Glossário_e_Bibliografia)
