@@ -10,7 +10,7 @@ flowchart LR
     app1(Aplicativo 1)
     app2(Aplicativo 2)
     app3(Aplicativo 3)
-    msg(Mensageria)
+    msg(Mensageria - RabbitMQ)
     api(API)
     bd[(Banco de dados)]
 
