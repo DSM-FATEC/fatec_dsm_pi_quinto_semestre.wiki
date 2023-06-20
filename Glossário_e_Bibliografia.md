@@ -4,15 +4,18 @@
   - Esteja cadastrado na tabela de artefatos do banco de dados;
   - Envie eventos para a mensageria sempre que seu estado mudar.
 
-- **Evento**: toda e qualquer mudança de estado que seja disparada pelos artefatos. Ex: “O semáforo Nº2 mudou para verde” ou “A loja O Boticário acabou de abrir”.
+- **Evento** ou **Estado**: toda e qualquer mudança de estado que seja disparada pelos artefatos. Ex: “O semáforo Nº2 mudou para verde” ou “A loja O Boticário acabou de abrir”.
 
 - **Mensageria**: é um serviço de terceiros que oferece suporte para a criação de uma fila de mensagens, onde cada uma dessas mensagens contém dados, essas mensagerias atuam seguindo a ideia de Produtor x Consumidor, onde os produtores enviam mensagens para a fila e os consumidores retiram e processam as mensagens da fila.
 
 - **IoT**: internet das coisas (internet of things), é um conceito que envolve o desenvolvimento de dispositivos físicos inteligentes que acessam e se comunicam pela internet. 
 
-- **BI**: Business Inteligence (Inteligência de negócios) combina análise empresarial, mineração de dados, visualização de dados, ferramentas/infraestrutura de dados e práticas recomendadas para ajudar as organizações a tomar decisões impulsionadas por dados
+- **API**: Nesse contexto, a API se refere a um microsserviço ou a conjunto dos mesmos que expõem endpoints REST ou websockets que possibilitam a comunicação entre a API e outros serviços, artefatos ou aplicativos.
 
-- **Big Data**: Big Data é um conjunto de dados maior e mais complexo, especialmente de novas fontes de dados.
+- **Endpoints**: São URLs que respondem à chamadas efetuadas utilizando os métodos HTTP, provendo acesso às funcionalidades da API.
+
+- **Websocket**: É um canal de comunicação bidirecional, em tempo real, estabelecido entre o aplicativo e a API.
+
 
 # Bibliografia
 
