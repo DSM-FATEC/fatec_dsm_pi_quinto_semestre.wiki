@@ -1,6 +1,6 @@
-Mensageria se trata de um serviço de troca de mensagens entre serviços de um mesmo sistema, ela visa permitir que diferentes serviços possam se comunicar de forma assíncrona e facilmente escalável.
+[Mensageria](Glossário_e_Bibliografia) se trata de um serviço de troca de mensagens entre serviços de um mesmo sistema, ela visa permitir que diferentes serviços possam se comunicar de forma assíncrona e facilmente escalável.
 
-No projeto utilizamos o [RabbitMQ](https://rabbitmq.com/) a partir da plataforma [Cloud AMQP](https://www.cloudamqp.com/) como serviço de mensageria que conecta os artefatos de IoT à API, seguindo uma arquitetura de `Fan-Out`, onde cada mensagem enviada para a mensageria é propagada para todos os seus consumidores, produzindo assim um fluxo de dados segundo a imagem:
+No projeto utilizamos o [RabbitMQ](https://rabbitmq.com/) a partir da plataforma [Cloud AMQP](https://www.cloudamqp.com/) como serviço de [mensageria](Glossário_e_Bibliografia) que conecta os [artefatos](Glossário_e_Bibliografia) de [IoT](Glossário_e_Bibliografia) à [API](Glossário_e_Bibliografia), seguindo uma arquitetura de `Fan-Out`, onde cada mensagem enviada para a [mensageria](Glossário_e_Bibliografia) é propagada para todos os seus consumidores, produzindo assim um fluxo de dados segundo a imagem:
 
 ```mermaid 
 flowchart LR
