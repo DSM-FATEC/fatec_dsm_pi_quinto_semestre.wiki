@@ -1,4 +1,4 @@
-No projeto os desenvolvimentos de IoT são marcados pelo desenvolvimento dos artefatos, que atuam como beacons, permitindo que o aplicativo possa detectar sua presença e notifique o usuário quando ele estiver próximo a algum artefato, segundo a imagem abaixo:
+No projeto os desenvolvimentos de [IoT](Glossário_e_Bibliografia) são marcados pelo desenvolvimento dos [artefatos](Glossário_e_Bibliografia), que atuam como [beacons](Glossário_e_Bibliografia), permitindo que o aplicativo possa detectar sua presença e notifique o usuário quando ele estiver próximo a algum [artefato](Glossário_e_Bibliografia), segundo a imagem abaixo:
 
 ```mermaid
 flowchart LR
@@ -22,7 +22,7 @@ flowchart LR
 
 ```
 
-Além dos artefatos atuarem apenas como beacons, eles também podem trabalhar de forma mais ativa, enviando eventos para a mensageria, de forma que seu estado seja notificado para todos os aplicativos conectados, segundo a imagem abaixo:
+Além dos [artefatos](Glossário_e_Bibliografia) atuarem apenas como [beacons](Glossário_e_Bibliografia), eles também podem trabalhar de forma mais ativa, enviando [eventos](Glossário_e_Bibliografia) para a [mensageria](Glossário_e_Bibliografia), de forma que seu [estado](Glossário_e_Bibliografia) seja notificado para todos os aplicativos conectados, segundo a imagem abaixo:
 
 ```mermaid
 flowchart LR
