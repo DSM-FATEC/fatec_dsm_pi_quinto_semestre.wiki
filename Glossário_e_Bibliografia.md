@@ -16,6 +16,7 @@
 
 - **Websocket**: É um canal de comunicação bidirecional, em tempo real, estabelecido entre o aplicativo e a API.
 
+- **Beacon**: É um canal de comunicação bidirecional, em tempo real, estabelecido entre o aplicativo e a API.
 
 # Bibliografia
 
