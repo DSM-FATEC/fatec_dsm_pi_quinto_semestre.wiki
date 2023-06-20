@@ -1,6 +1,6 @@
 # Requisitos Funcionais
 
-Os requisitos funcionais ditam como os componentes (API, [artefato](Glossário_e_Bibliografia) e Mobile) se comportam em conjunto e se comunicam, sendo esses processos definidos pelos seguintes diagramas:
+Os requisitos funcionais ditam como os componentes (API, [artefatos](Glossário_e_Bibliografia) e aplicativo) se comportam em conjunto, cobrindo desde a sua comunicação até a seus processos e regras de negócio, definidos pelos seguintes diagramas:
 
 <p align="center">
 
@@ -214,8 +214,8 @@ sequenceDiagram
     deactivate API
 ```
 
-Em nossa estrutura possuímos a API com seus endpoints, uma mensageria e os [artefatos](Glossário_e_Bibliografia) de IoT, cujas documentações específicas podem ser encontradas em:
+Os serviços que compõem o backend da aplicação são compostos por uma API, uma mensageria e os [artefatos](Glossário_e_Bibliografia) de IoT, cujas documentações específicas podem ser encontradas em:
 
-- [Endpoints](Endpoints)
+- [Endpoints da API](Endpoints)
 - [Mensageria](Mensageria)
-- [IoT](IoT)
+- [Artefatos de IoT](IoT)
