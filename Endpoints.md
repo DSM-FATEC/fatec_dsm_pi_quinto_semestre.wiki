@@ -13,4 +13,4 @@ Os [endpoints](Glossário_e_Bibliografia) da [API](Glossário_e_Bibliografia) s�
 
 A [API](Glossário_e_Bibliografia) também conta com [endpoints](Glossário_e_Bibliografia) de [websocket](Glossário_e_Bibliografia), os quais não se encontram no [Swagger](https://swagger.io/) da aplicação. São definidos por:
 
-- `wss://guiame-api.3far1ivu8btka.us-east-1.cs.amazonlightsail.com/evento/ws/{ID MOBILE}`: Websocket que recebe os eventos enviados pelos artefatos, com cada evento possuindo o schema `EventoSchema`, definido pelo Swagger da aplicação.
+- `wss://guiame-api.3far1ivu8btka.us-east-1.cs.amazonlightsail.com/evento/ws/{ID MOBILE}`: Websocket que recebe os eventos enviados pelos artefatos, com cada evento possuindo o schema `EventoSchema`, definido pelo [Swagger](https://swagger.io/) da aplicação.
