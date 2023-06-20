@@ -13,4 +13,4 @@ Os endpoints da API são documentados através de uma interface [Swagger](https:
 
 A API também conta com endpoints de websocket, os quais não se encontram no Swagger da aplicação. São definidos por:
 
-- `WS {URL BASE}/evento/ws/{ID MOBILE}`: Websocket que recebe os eventos enviados pelos artefatos, com cada evento possuindo o schema `EventoSchema`, definido pelo Swagger da aplicação.
+- `WS wss://guiame-api.3far1ivu8btka.us-east-1.cs.amazonlightsail.com/evento/ws/{ID MOBILE}`: Websocket que recebe os eventos enviados pelos artefatos, com cada evento possuindo o schema `EventoSchema`, definido pelo Swagger da aplicação.
