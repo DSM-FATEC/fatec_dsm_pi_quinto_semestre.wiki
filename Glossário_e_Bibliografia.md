@@ -1,26 +1,26 @@
 # Glossário
 
+- **API**: Nesse contexto, a API se refere a um microsserviço ou a conjunto dos mesmos que expõem endpoints REST ou websockets que possibilitam a comunicação entre a API e outros serviços, artefatos ou aplicativos.
+
 - **Artefato**: são quaisquer objetos de cidade inteligente que estejam conectados à mensageria da aplicação e que, possuam ao menos uma das seguintes características:
   - Esteja cadastrado na tabela de artefatos do banco de dados;
   - Envie eventos para a mensageria sempre que seu estado mudar.
 
-- **Evento** ou **Estado**: toda e qualquer mudança de estado que seja disparada pelos artefatos. Ex: “O semáforo Nº2 mudou para verde” ou “A loja O Boticário acabou de abrir”.
-
-- **Mensageria**: é um serviço de terceiros que oferece suporte para a criação de uma fila de mensagens, onde cada uma dessas mensagens contém dados, essas mensagerias atuam seguindo a ideia de Produtor x Consumidor, onde os produtores enviam mensagens para a fila e os consumidores retiram e processam as mensagens da fila.
-
-- **IoT**: internet das coisas (internet of things), é um conceito que envolve o desenvolvimento de dispositivos físicos inteligentes que acessam e se comunicam pela internet. 
-
-- **API**: Nesse contexto, a API se refere a um microsserviço ou a conjunto dos mesmos que expõem endpoints REST ou websockets que possibilitam a comunicação entre a API e outros serviços, artefatos ou aplicativos.
+- **Beacon**: Artefato demonstrativo, que não emite eventos.
 
 - **Endpoints**: São URLs que respondem à chamadas efetuadas utilizando os métodos HTTP, provendo acesso às funcionalidades da API.
 
-- **Websocket**: É um canal de comunicação bidirecional, em tempo real, estabelecido entre o aplicativo e a API.
+- **Evento** ou **Estado**: toda e qualquer mudança de estado que seja disparada pelos artefatos. Ex: “O semáforo Nº2 mudou para verde” ou “A loja O Boticário acabou de abrir”.
 
-- **Beacon**: Artefato demonstrativo, que não emite eventos.
+- **IoT**: internet das coisas (internet of things), é um conceito que envolve o desenvolvimento de dispositivos físicos inteligentes que acessam e se comunicam pela internet. 
+
+- **Mensageria**: é um serviço de terceiros que oferece suporte para a criação de uma fila de mensagens, onde cada uma dessas mensagens contém dados, essas mensagerias atuam seguindo a ideia de Produtor x Consumidor, onde os produtores enviam mensagens para a fila e os consumidores retiram e processam as mensagens da fila.
+
+- **Paas**: Modelo de negócio que possui um ambiente de desenvolvimento e implantação completo na nuvem, onde adquire-se os recursos necessários por meio de um provedor de serviços de nuvem e os acessa por uma conexão com a Internet segura.
 
 - **Saas**: Modelo de negócio que desenvolve e comercializa softwares como serviços.
 
-- **Paas**: Modelo de negócio que possui um ambiente de desenvolvimento e implantação completo na nuvem, onde adquire-se os recursos necessários por meio de um provedor de serviços de nuvem e os acessa por uma conexão com a Internet segura.
+- **Websocket**: É um canal de comunicação bidirecional, em tempo real, estabelecido entre o aplicativo e a API.
 
 # Bibliografia
 
