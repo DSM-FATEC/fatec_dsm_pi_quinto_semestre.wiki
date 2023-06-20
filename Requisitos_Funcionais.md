@@ -1,6 +1,6 @@
 # Requisitos Funcionais
 
-Os requisitos funcionais ditam como os componentes (API, [artefatos](Glossário_e_Bibliografia) e aplicativo) se comportam em conjunto, cobrindo desde a sua comunicação até a seus processos e regras de negócio, definidos pelos seguintes diagramas:
+Os requisitos funcionais ditam como os componentes ([API](Glossário_e_Bibliografia), [artefatos](Glossário_e_Bibliografia) e aplicativo) se comportam em conjunto, cobrindo desde a sua comunicação até a seus processos e regras de negócio, definidos pelos seguintes diagramas:
 
 <p align="center">
 
@@ -34,7 +34,7 @@ flowchart LR
     a --> b([Disparar eventos para o tópico MQTT])
 ```
 
-## Casos de uso da api
+## Casos de uso da [API](Glossário_e_Bibliografia)
 
 ```mermaid
 flowchart LR
@@ -78,7 +78,7 @@ flowchart LR
     api <== websocket ==> app3
 ```
 
-## Comunicação em beacons
+## Comunicação em [Beacons](Glossário_e_Bibliografia)
 
 ```mermaid
 flowchart LR
@@ -214,7 +214,7 @@ sequenceDiagram
     deactivate API
 ```
 
-Os serviços que compõem o backend da aplicação são compostos por uma API, uma mensageria e os [artefatos](Glossário_e_Bibliografia) de IoT, cujas documentações específicas podem ser encontradas em:
+Os serviços que compõem o backend da aplicação são compostos por uma [API](Glossário_e_Bibliografia), uma [mensageria](Glossário_e_Bibliografia) e os [artefatos](Glossário_e_Bibliografia) de [IoT](Glossário_e_Bibliografia), cujas documentações específicas podem ser encontradas em:
 
 - [Endpoints da API](Endpoints)
 - [Mensageria](Mensageria)
