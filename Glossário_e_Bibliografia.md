@@ -18,6 +18,10 @@
 
 - **Beacon**: Artefato demonstrativo, que não emite eventos.
 
+- **Saas**: Modelo de negócio que desenvolve e comercializa softwares como serviços.
+
+- **Paas**: Modelo de negócio que possui um ambiente de desenvolvimento e implantação completo na nuvem, onde adquire-se os recursos necessários por meio de um provedor de serviços de nuvem e os acessa por uma conexão com a Internet segura.
+
 # Bibliografia
 
 https://plantarideias.com.br/quais-sao-os-beneficios-de-uma-cidade-inteligente/ 
