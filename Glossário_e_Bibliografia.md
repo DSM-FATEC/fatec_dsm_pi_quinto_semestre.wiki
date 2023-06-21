@@ -24,62 +24,62 @@
 
 # Bibliografia
 
-Acessibilidade e design universal: conceitos, desafios e perspectivas. São Paulo: SENAC, 2016. FERNANDES, Simone;
+Acessibilidade e design universal: conceitos, desafios e perspectivas. São Paulo: SENAC, 2016. FERNANDES, Simone ;
 
-[Apple. VoiceOver: Acessibilidade no iPhone, iPad e iPod touch Acessibilidade - Visão](https://www.apple.com/br/accessibility/iphone/vision/);
+[Apple. VoiceOver: Acessibilidade no iPhone, iPad e iPod touch Acessibilidade - Visão](https://www.apple.com/br/accessibility/iphone/vision/) ;
 
-[Cidades Inteligentes: o que são e suas vantagens](https://online.pucrs.br/blog/public/cidades-inteligentes-conceito-e-vantagens);
+[Cidades Inteligentes: o que são e suas vantagens](https://online.pucrs.br/blog/public/cidades-inteligentes-conceito-e-vantagens) ;
 
-[Cinco estratégias de monetização para seu app ](https://admob.google.com/intl/pt-BR_br/home/resources/5-app-monetization-strategies-to-grow-and-monetize-your-app/);
+[Cinco estratégias de monetização para seu app](https://admob.google.com/intl/pt-BR_br/home/resources/5-app-monetization-strategies-to-grow-and-monetize-your-app/) ;
 
-[Código de Trânsito Brasileiro (Lei nº 9.503/1997)](http://www.planalto.gov.br/ccivil_03/leis/l9503.htm);
+[Código de Trânsito Brasileiro (Lei nº 9.503/1997)](http://www.planalto.gov.br/ccivil_03/leis/l9503.htm) ;
 
-[Como a acessibilidade deve integrar as cidades inteligentes](https://iparadigma.org.br/como-a-acessibilidade-deve-integrar-as-cidades-inteligentes/);
+[Como a acessibilidade deve integrar as cidades inteligentes](https://iparadigma.org.br/como-a-acessibilidade-deve-integrar-as-cidades-inteligentes/) ;
 
-[Decreto nº 5.296/2004](http://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5296.htm);
+[Decreto nº 5.296/2004](http://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5296.htm) ;
 
-[Flutter - Build apps for any screen](https://flutter.dev/);
+[Flutter - Build apps for any screen](https://flutter.dev/) ;
 
-[Gerenciamento de Projetos, PMI-PMO-PMP-Canvas](https://robsoncamargo.com.br/blog/modelo-de-canvas-para-o-gerenciamento-de-projetos);
+[Gerenciamento de Projetos, PMI-PMO-PMP-Canvas](https://robsoncamargo.com.br/blog/modelo-de-canvas-para-o-gerenciamento-de-projetos) ;
 
-[Google. Android Accessibility Suite. Acessibilidade do Android – Apps no Google Play](https://play.google.com/store/apps/details?id=com.google.android.marvin.talkback&hl=pt_BR);
+[Google. Android Accessibility Suite. Acessibilidade do Android – Apps no Google Play](https://play.google.com/store/apps/details?id=com.google.android.marvin.talkback&hl=pt_BR) ;
 
-[Guia de monetização de aplicativos móveis: comece a ganhar dinheiro com seu aplicativo móvel](https://appmaster.io/pt/blog/guia-de-monetizacao-de-aplicativos-para-dispositivos-moveis);
+[Guia de monetização de aplicativos móveis: comece a ganhar dinheiro com seu aplicativo móvel](https://appmaster.io/pt/blog/guia-de-monetizacao-de-aplicativos-para-dispositivos-moveis) ;
 
-[Helping people with disabilities navigate the world](https://www.lazarillo.cl);
+[Helping people with disabilities navigate the world](https://www.lazarillo.cl) ;
 
-[How IoT and smart city technology works - Insider Intelligence](https://www.insiderintelligence.com/insights/iot-smart-city-technology/#:~:text=What%20is%20a%20smart%20city,utilities%20and%20services%2C%20and%20more.);
+[How IoT and smart city technology works - Insider Intelligence](https://www.insiderintelligence.com/insights/iot-smart-city-technology/#:~:text=What%20is%20a%20smart%20city,utilities%20and%20services%2C%20and%20more.) ;
 
-[Introdução ao PM Canvas  Uma Nova Forma de Gerenciar](https://www.devmedia.com.br/introducao-ao-pm-canvas-uma-nova-forma-de-gerenciar/33333);
+[Introdução ao PM Canvas  Uma Nova Forma de Gerenciar](https://www.devmedia.com.br/introducao-ao-pm-canvas-uma-nova-forma-de-gerenciar/33333) ;
 
-[Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015)](http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm);
+[Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015)](http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm) ;
 
-[Microsoft Soundscape - Microsoft Research](https://www.microsoft.com/en-us/research/product/soundscape/);
+[Microsoft Soundscape - Microsoft Research](https://www.microsoft.com/en-us/research/product/soundscape/) ;
 
-[Monetização de aplicativos: 5 modelos para gerar receita](https://usemobile.com.br/monetizacao-de-aplicativos-modelos-receita/);
+[Monetização de aplicativos: 5 modelos para gerar receita](https://usemobile.com.br/monetizacao-de-aplicativos-modelos-receita/) ;
 
-[Norma Regulamentadora 9050/2015 Ministério do Trabalho e Emprego](http://www.mte.gov.br/legislacao/normas_regulamentadoras/nr_9050.pdf);
+[Norma Regulamentadora 9050/2015 Ministério do Trabalho e Emprego](http://www.mte.gov.br/legislacao/normas_regulamentadoras/nr_9050.pdf) ;
 
-[O que é Big Data?](https://www.oracle.com/br/big-data/what-is-big-data/);
+[O que é Big Data?](https://www.oracle.com/br/big-data/what-is-big-data/) ;
 
-[O que é business intelligence? Seu guia sobre o BI e por que ele é importante](https://www.tableau.com/pt-br/learn/articles/business-intelligence);
+[O que é business intelligence? Seu guia sobre o BI e por que ele é importante](https://www.tableau.com/pt-br/learn/articles/business-intelligence) ;
 
-[O que é uma cidade inteligente?](https://fgvprojetos.fgv.br/noticias/o-que-e-uma-cidade-inteligente);
+[O que é uma cidade inteligente?](https://fgvprojetos.fgv.br/noticias/o-que-e-uma-cidade-inteligente) ;
 
-[(PDF) CONTROLADOR DE TRÁFEGO: SEMÁFORO INTELIGENTE](https://repositorio.uniceub.br/jspui/bitstream/123456789/3290/2/20218680.pdf);
+[(PDF) CONTROLADOR DE TRÁFEGO: SEMÁFORO INTELIGENTE](https://repositorio.uniceub.br/jspui/bitstream/123456789/3290/2/20218680.pdf) ;
 
-[(PDF) SEMÁFORO INTELIGENTE](https://www.researchgate.net/publication/342248289_SEMAFORO_INTELIGENTE);
+[(PDF) SEMÁFORO INTELIGENTE](https://www.researchgate.net/publication/342248289_SEMAFORO_INTELIGENTE) ;
 
-[(PDF) OPERAÇÃO DE SEMÁFOROS](https://pessoas.feb.unesp.br/barbara/files/2012/08/LIVETCAP7.pdf);
+[(PDF) OPERAÇÃO DE SEMÁFOROS](https://pessoas.feb.unesp.br/barbara/files/2012/08/LIVETCAP7.pdf) ;
 
-[Pioneering accessible navigation – indoors and outdoors](https://www.blindsquare.com);
+[Pioneering accessible navigation – indoors and outdoors](https://www.blindsquare.com) ;
 
-[Resolução nº 304/2008 do Conselho Nacional de Trânsito (Contran)](http://www.denatran.gov.br/images/Resolucoes/Resolucao3042008.pdf);
+[Resolução nº 304/2008 do Conselho Nacional de Trânsito (Contran)](http://www.denatran.gov.br/images/Resolucoes/Resolucao3042008.pdf) ;
 
-[Quais são os benefícios de uma cidade inteligente?](https://plantarideias.com.br/quais-sao-os-beneficios-de-uma-cidade-inteligente/);
+[Quais são os benefícios de uma cidade inteligente?](https://plantarideias.com.br/quais-sao-os-beneficios-de-uma-cidade-inteligente/) ;
 
-[Semáforos inteligentes](https://www.poli.usp.br/noticias/1450-semaforos-inteligentes.html);
+[Semáforos inteligentes](https://www.poli.usp.br/noticias/1450-semaforos-inteligentes.html) ;
 
-[Semáforos Inteligentes: como funcionam e quais são os benefícios? - DGT](https://dgt.com.br/semaforos-inteligentes-como-funcionam-e-quais-sao-os-beneficios/#:~:text=Um%20sistema%20de%20sem%C3%A1foro%20inteligente,seguran%C3%A7a%20para%20motoristas%20e%20pedestres.);
+[Semáforos Inteligentes: como funcionam e quais são os benefícios? - DGT](https://dgt.com.br/semaforos-inteligentes-como-funcionam-e-quais-sao-os-beneficios/#:~:text=Um%20sistema%20de%20sem%C3%A1foro%20inteligente,seguran%C3%A7a%20para%20motoristas%20e%20pedestres.) ;
 
-[Wayfindr - Accessible Indoor Audio Navigation](https://www.wayfindr.net).
+[Wayfindr - Accessible Indoor Audio Navigation](https://www.wayfindr.net) .
