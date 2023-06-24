@@ -21,7 +21,7 @@ Um dos casos em que o Trivy permitiu que melhorásse-mos a segurança do projeto
 </p>
 
 <p align="center">
-    <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/50c97e5c-199e-45d8-aa30-eeeed1ac3843" width="60%">
+    <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/69393a8b-9476-4cdf-9655-b7bbda9404ba" width="60%">
 </p>
 
 ### Segurança nos artefatos
