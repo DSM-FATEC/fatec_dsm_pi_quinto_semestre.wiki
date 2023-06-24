@@ -10,7 +10,19 @@ Especificamente no backend do projeto também há a ofuscação dos dados sensí
     <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/7e25aafc-c78d-4acb-9f77-e2a2560fbc85" >
 </p>
 
-Já no caso dos artefatos suas credenciais de acesso, [endpoints](Glossário_e_Bibliografia) e dados são compilados com o executável implementado no [NodeMCU](https://www.nodemcu.com/index_en.html) antes de serem instalados, impedindo, portanto, que essas informações sejam expostas. 
+Além da ofuscação de dados sensíveis também garantimos a segurança do backend do projeto a partir do uso da ferramenta de verificação de vulnerabilidades [Trivy](https://trivy.dev/), garantindo que nenhuma potencial brecha chegue aos ambientes de produção e permitindo que quaisquer problemas sejam encontrados.
+
+Um dos casos em que o Trivy permitiu que melhorásse-mos a segurança do projeto foi em uma build, onde o Trivy apontou que uma biblioteca do projeto apresentava uma falha grave de segurança, e que poderia ser atualizada para uma versão corrigida, segundo as imagens dos resultados antes e depois da correção:
+
+<p align="center">
+    <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/30fdb3b7-b2ef-4266-bb34-5d009945e29b" width="60%">
+</p>
+
+<p align="center">
+    <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/50c97e5c-199e-45d8-aa30-eeeed1ac3843" width="60%">
+</p>
+
+Já no caso dos artefatos suas credenciais de acesso, [endpoints](Glossário_e_Bibliografia) e dados são compilados com o executável implementado no [NodeMCU](https://www.nodemcu.com/index_en.html) antes de serem instalados, impedindo, portanto, que essas informações sejam expostas.
 
 ## Segurança de infraestrutura
 
@@ -24,7 +36,11 @@ Além das camadas de segurança trazidas pelo uso dos serviços AWS também apli
 
 ### Isolamento de portas
 
-Os contêineres que hospedam os microsserviços da aplicação tem todas as suas portas TCP/IP não essenciais fechadas, impedindo que endereços que possam levar a brechas de segurança, como, por exemplo, as portas 22 e 21 sejam expostos na internet, essa camada de proteção também se aplica ao banco de dados, que possuí apenas a porta 5432 aberta.
+Os contêineres que hospedam os microsserviços da aplicação tem todas as suas portas TCP/IP não essenciais fechadas, impedindo que endereços que possam levar a brechas de segurança, como, por exemplo, as portas 22 e 21 sejam expostos na internet, conforme a imagem abaixo:
+
+<p align="center">
+    <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/787e9aab-0dba-417b-88c9-3a5a4563d0ec" width="60%">
+</p>
 
 ### Registro de log para qualquer chamada de API
 
@@ -37,4 +53,8 @@ Fazemos o registro permanente de todas as chamadas feitas contra a API, para que
 
 ### Isolamento do banco de dados para acesso externo
 
-O banco de dados de produção da aplicação possui acesso fechado para quaisquer consultas externas, sendo aberto apenas para os serviços que rodam dentro da sua mesma instância do Amazon Lightsail, ou seja, seu acesso fica limitado a API. 
+O banco de dados de produção da aplicação possui acesso fechado para quaisquer consultas externas, sendo aberto apenas para os serviços que rodam dentro da sua mesma instância do Amazon Lightsail, ou seja, seu acesso fica limitado a API, conforme a imagem abaixo:
+
+<p align="center">
+    <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/65fa2cbb-87ed-405a-8971-c86f20044f27" width="60%">
+</p>
