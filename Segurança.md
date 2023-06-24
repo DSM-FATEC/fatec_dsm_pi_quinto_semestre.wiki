@@ -2,15 +2,17 @@ Para garantir a integridade dos serviços que compõem o backend do projeto fora
 
 ## Segurança de aplicação
 
-Os serviços que compõem a camada de aplicação do projeto (backend e artefatos) possuem técnicas que garantem que seus dados e suas credenciais sejam mantidas em segurança, como o uso de configurações salvas em variáveis de ambiente que permanecem apenas nesse ambiente de execução, portanto são indisponíveis para acesso externo, garantindo que elas não sejam expostas.
+Os serviços que compõem a camada de aplicação do projeto (backend e artefatos) possuem técnicas que garantem que seus dados e suas credenciais sejam mantidas em segurança, como o uso de configurações salvas em variáveis de ambiente que permanecem apenas nesse ambiente de execução, portanto são indisponíveis para acesso externo, garantindo que elas não sejam expostas. Além dessas medidas também aplicamos processos de segurança próprios para o backend e para os artefatos.
 
-Especificamente no backend do projeto também há a ofuscação dos dados sensíveis, como senhas de usuário, criptografadas pelo algorítimo `Bcrypt` antes de serem salvas no banco, esse processo ocorre da seguinte forma:
+### Segurança no backend
+
+Especificamente no backend do projeto realizamos a ofuscação dos dados sensíveis, como senhas de usuário, criptografadas pelo algorítimo `Bcrypt` antes de serem salvas no banco, esse processo ocorre da seguinte forma:
 
 <p align="center">
     <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/7e25aafc-c78d-4acb-9f77-e2a2560fbc85" >
 </p>
 
-Além da ofuscação de dados sensíveis também garantimos a segurança do backend do projeto a partir do uso da ferramenta de verificação de vulnerabilidades [Trivy](https://trivy.dev/), garantindo que nenhuma potencial brecha chegue aos ambientes de produção e permitindo que quaisquer problemas sejam encontrados.
+Além da ofuscação de dados sensíveis também garantimos a segurança do backend do projeto a partir do uso da ferramenta de verificação de vulnerabilidades [Trivy](https://trivy.dev/), garantindo que nenhuma potencial brecha chegue aos ambientes de produção e permitindo que quaisquer problemas sejam encontrados durante o desenvolvimento, antes da compilação da imagem Docker final.
 
 Um dos casos em que o Trivy permitiu que melhorásse-mos a segurança do projeto foi em uma build, onde o Trivy apontou que uma biblioteca do projeto apresentava uma falha grave de segurança, e que poderia ser atualizada para uma versão corrigida, segundo as imagens dos resultados antes e depois da correção:
 
@@ -22,6 +24,8 @@ Um dos casos em que o Trivy permitiu que melhorásse-mos a segurança do projeto
     <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/50c97e5c-199e-45d8-aa30-eeeed1ac3843" width="60%">
 </p>
 
+### Segurança nos artefatos
+
 Já no caso dos artefatos suas credenciais de acesso, [endpoints](Glossário_e_Bibliografia) e dados são compilados com o executável implementado no [NodeMCU](https://www.nodemcu.com/index_en.html) antes de serem instalados, impedindo, portanto, que essas informações sejam expostas.
 
 ## Segurança de infraestrutura
@@ -31,8 +35,8 @@ Com o projeto hospedado exclusivamente em serviços de [cloud](https://aws.amazo
 Além das camadas de segurança trazidas pelo uso dos serviços AWS também aplicamos medidas adicionais que garantem um maior isolamento, observabilidade e resiliência da aplicação, como:
 
 1. Isolamento de portas
-2. Registro de log para qualquer chamada da API
-3. Isolamento do banco de dados para acesso externo
+2. Isolamento do banco de dados para acesso externo
+3. Registro de log para qualquer chamada da API
 
 ### Isolamento de portas
 
@@ -42,19 +46,18 @@ Os contêineres que hospedam os microsserviços da aplicação tem todas as suas
     <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/787e9aab-0dba-417b-88c9-3a5a4563d0ec" width="60%">
 </p>
 
-### Registro de log para qualquer chamada de API
-
-Fazemos o registro permanente de todas as chamadas feitas contra a API, para que quaisquer tentativas de ataques exploratórios (em que há uma abundância de chamadas visando vulnerabilidades conhecidas) possam ser identificados, permitindo que futuros ataques que visem vulnerabilidades conhecidas sejam evitadas. 
-
-<p align="center">
-    <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/7c94d0ab-0936-4024-8189-817ffc4924a3">
-</p>
-
-
 ### Isolamento do banco de dados para acesso externo
 
 O banco de dados de produção da aplicação possui acesso fechado para quaisquer consultas externas, sendo aberto apenas para os serviços que rodam dentro da sua mesma instância do Amazon Lightsail, ou seja, seu acesso fica limitado a API, conforme a imagem abaixo:
 
 <p align="center">
     <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/65fa2cbb-87ed-405a-8971-c86f20044f27" width="60%">
+</p>
+
+### Registro de log para qualquer chamada de API
+
+Fazemos o registro permanente de todas as chamadas feitas contra a API, para que quaisquer tentativas de ataques exploratórios (em que há uma abundância de chamadas visando vulnerabilidades conhecidas) possam ser identificados, permitindo que futuros ataques que visem vulnerabilidades conhecidas sejam evitadas. 
+
+<p align="center">
+    <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/7c94d0ab-0936-4024-8189-817ffc4924a3" width="60%">
 </p>
