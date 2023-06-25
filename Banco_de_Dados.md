@@ -2,6 +2,14 @@ No guia-me utilizamos uma base de dados relacional [PostgreSQL](https://www.post
 
 ```mermaid
 erDiagram
+    logs {
+        serial id PK "unique, not null"
+        varchar(10) nivel "not null"
+        text mensagem "not null"
+        timestamp criado_em "default now()"
+        timestamp atualizado_em "default now()"
+    } 
+
     usuarios {
         serial id PK "unique, not null"
         varchar(100) id_google "unique"
