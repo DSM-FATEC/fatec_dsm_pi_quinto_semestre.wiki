@@ -2,7 +2,7 @@ Para garantir a integridade dos serviços que compõem o backend do projeto fora
 
 ## Segurança de aplicação
 
-Os serviços que compõem a camada de aplicação do projeto (backend e artefatos) possuem técnicas que garantem que seus dados e suas credenciais sejam mantidas em segurança, como o uso de configurações salvas em variáveis de ambiente que permanecem apenas nesse ambiente de execução, portanto são indisponíveis para acesso externo, garantindo que elas não sejam expostas. Além dessas medidas também aplicamos processos de segurança próprios para o backend e para os artefatos.
+Os serviços que compõem a camada de aplicação do projeto (backend e artefatos) possuem técnicas que garantem que seus dados e suas credenciais sejam mantidas em segurança, como o uso de configurações salvas em variáveis de ambiente que permanecem apenas nesse ambiente de execução e indisponíveis para acesso externo, garantindo que elas não sejam expostas. Além dessas medidas também aplicamos processos de segurança próprios para o backend e para os artefatos.
 
 ### Segurança no backend
 
@@ -12,9 +12,9 @@ Especificamente no backend do projeto realizamos a ofuscação dos dados sensív
     <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/7e25aafc-c78d-4acb-9f77-e2a2560fbc85" >
 </p>
 
-Além da ofuscação de dados sensíveis também garantimos a segurança do backend do projeto a partir do uso da ferramenta de verificação de vulnerabilidades [Trivy](https://trivy.dev/), garantindo que nenhuma potencial brecha chegue aos ambientes de produção e permitindo que quaisquer problemas sejam encontrados durante o desenvolvimento, antes da compilação da imagem Docker final.
+Além da ofuscação de dados sensíveis também garantimos a segurança do backend do projeto a partir do uso da ferramenta de verificação de vulnerabilidades [Trivy](https://trivy.dev/), garantindo que nenhuma potencial brecha chegue aos ambientes de produção e permita que quaisquer problemas sejam encontrados durante o desenvolvimento, antes da compilação da imagem Docker final.
 
-Um dos casos em que o Trivy permitiu que melhorásse-mos a segurança do projeto foi em uma build, onde o Trivy apontou que uma biblioteca do projeto apresentava uma falha grave de segurança, e que poderia ser atualizada para uma versão corrigida, segundo as imagens dos resultados antes e depois da correção:
+O Trivy também permitiu a melhoria na segurança do projeto com uma build, onde apontou que uma biblioteca apresentava uma falha grave de segurança, e que poderia ser atualizada para uma versão corrigida, seguem imagens dos resultados antes e depois da correção:
 
 <p align="center">
     <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/30fdb3b7-b2ef-4266-bb34-5d009945e29b" width="60%">
@@ -56,7 +56,7 @@ O banco de dados de produção da aplicação possui acesso fechado para quaisqu
 
 ### Registro de log para qualquer chamada de API
 
-Fazemos o registro permanente de todas as chamadas feitas contra a API, para que quaisquer tentativas de ataques exploratórios (em que há uma abundância de chamadas visando vulnerabilidades conhecidas) possam ser identificados, permitindo que futuros ataques que visem vulnerabilidades conhecidas sejam evitadas. 
+É realizado o registro permanente de todas as chamadas feitas contra a API, para que quaisquer tentativas de ataques exploratórios (em que há uma abundância de chamadas visando vulnerabilidades conhecidas) possam ser identificados, e então evitados.
 
 <p align="center">
     <img src="https://github.com/DSM-FATEC/fatec_dsm_pi_quinto_semestre/assets/51335343/7c94d0ab-0936-4024-8189-817ffc4924a3" width="60%">
